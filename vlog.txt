@@ -1,0 +1,400 @@
+    Tphases=pr=0 end=8
+18:14:01 #89844 run 46263063080.1: 7s  Tphases=pr=0 end=7exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=7
+18:14:01 #89843 run 46262887731.1: 7s  Tphases=pr=0 end=7exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=7
+18:14:01 #89847 run 46263042707.1: 7s  Tphases=pr=0 end=7exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=7
+18:14:03 #89850 run 46263070604.1: 8s  Tphases=pr=0 end=8exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=8
+18:14:05 #89855 run 46263065355.1: 8s  Tphases=pr=0 end=8exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=8
+18:14:08 #89861 run 46263113137.1: 8s  Tphases=pr=0 end=8exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=8
+18:14:08 #89869 run 46262941680.1: 5s  Tphases=pr=0 end=5exit 0 skip: stale
+18:14:09 #89866 run 46263044992.1: 7s  Tphases=pr=0 end=7exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=7
+18:14:20 #89819 run 46262973941.1: 39s  Tphases=pr=0 refs=4 decide=4 lintprep=7 indexed=7 lint=7 premerge=7 merged=38 end=39exit 0 merged by git
+18:14:22 #89798 run 46262781429.1: 53s group commit: 2 merges fetch=5.146048222s build=.982644097s push=18.748587029s builder=index slot=9 requests=2 Tphases=pr=0 refs=4 decide=4 lintprep=13 indexed=13 lint=13 premerge=13 merged=50 end=53exit 0 merged by git
+18:14:38 #89856 run 46263072682.1: 41s  Tphases=pr=0 refs=4 decide=4 lintprep=7 indexed=7 lint=7 premerge=7 merged=40 end=41exit 0 merged by git
+18:14:38 #89834 run 46263031479.1: 47s  Tphases=pr=0 refs=5 decide=5 lintprep=8 indexed=9 lint=9 premerge=9 merged=46 end=47exit 0 merged by git
+18:14:38 #89836 run 46263025277.1: 47s  Tphases=pr=0 refs=8 decide=8 lintprep=11 indexed=11 lint=11 premerge=11 end=47exit 0 already on main
+18:14:38 #89864 run 46263107133.1: 36s  Tphases=pr=0 refs=4 decide=4 lintprep=7 indexed=8 lint=8 premerge=8 merged=35 end=36exit 0 merged by git
+18:14:38 #89863 run 46263059982.1: 38s  Tphases=pr=0 refs=8 decide=9 lintprep=11 indexed=11 lint=11 premerge=11 merged=37 end=38exit 0 merged by git
+18:14:39 #89853 run 46262918358.1: 42s  Tphases=pr=0 refs=4 decide=4 lintprep=6 indexed=7 lint=7 premerge=7 end=42exit 0 already on main
+18:14:39 #89860 run 46263091483.1: 41s  Tphases=pr=0 refs=8 decide=8 lintprep=10 indexed=10 lint=10 premerge=10 merged=39 end=41exit 0 merged by git
+18:14:39 #89832 run 46262866194.1: 49s  Tphases=pr=0 refs=3 decide=4 lintprep=7 indexed=7 lint=7 premerge=7 end=49exit 0 already on main
+18:14:39 #89872 run 46268331340.1: 33s  Tphases=pr=0 refs=5 decide=5 lintprep=8 indexed=9 lint=9 premerge=9 merged=31 end=33exit 0 merged by git
+18:14:39 #89835 run 46262875490.1: 48s  Tphases=pr=0 refs=4 decide=4 lintprep=8 indexed=10 lint=10 premerge=10 merged=46 end=48exit 0 merged by git
+18:14:39 #89845 run 46263021285.1: 45s  Tphases=pr=0 refs=4 decide=4 lintprep=8 indexed=8 lint=8 premerge=8 merged=43 end=45exit 0 merged by git
+18:14:39 #89859 run 46262930106.1: 41s  Tphases=pr=1 refs=5 decide=5 lintprep=14 indexed=15 lint=15 premerge=15 merged=39 end=41exit 0 merged by git
+18:14:39 #89868 run 46262941567.1: 36s  Tphases=pr=0 refs=4 decide=5 lintprep=7 indexed=7 lint=7 premerge=7 merged=34 end=36exit 0 merged by git
+18:14:39 #89839 run 46263000279.1: 47s  Tphases=pr=1 refs=4 decide=4 lintprep=8 indexed=9 lint=9 premerge=9 merged=45 end=47exit 0 merged by git
+18:14:39 #89874 run 46262944234.1: 30s  Tphases=pr=0 refs=3 decide=3 lintprep=6 indexed=6 lint=6 premerge=6 merged=28 end=30exit 0 merged by git
+18:14:39 #89854 run 46263082200.1: 42s  Tphases=pr=0 refs=8 decide=8 lintprep=10 indexed=11 lint=11 premerge=11 merged=40 end=42exit 0 merged by git
+18:14:40 #89870 run 46263089062.1: 36s  Tphases=pr=0 refs=7 decide=7 lintprep=10 indexed=10 lint=11 premerge=11 merged=33 end=36exit 0 merged by git
+18:14:40 #89831 run 46262867318.1: 51s group commit: 16 merges fetch=4.899710799s build=3.497906133s push=9.280924829s builder=index slot=23 requests=19 Tphases=pr=0 refs=5 decide=5 lintprep=8 indexed=8 lint=8 premerge=8 merged=48 end=51exit 0 merged by git
+18:14:41 #89841 run 46263028777.1: 48s  Tphases=pr=0 refs=7 decide=8 lintprep=11 indexed=12 lint=12 premerge=12 merged=44 end=48exit 0 merged by git
+18:14:49 #89905 run 46262973181.1: 8s  Tphases=pr=0 end=8exit 1 
+    gh: The request could not be processed because too many files changed (HTTP 422)
+    Tphases=pr=0 end=8
+18:14:50 #89907 run 46262983678.1: 7s  Tphases=pr=0 end=7exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=7
+18:14:51 #89891 run 46264253140.1: 11s  Tphases=pr=0 end=11exit 1 
+    gh: Server Error (HTTP 502)
+    Tphases=pr=0 end=11
+18:14:51 #89898 run 46263078771.1: 11s  Tphases=pr=0 end=11exit 1 
+    gh: Server Error (HTTP 502)
+    Tphases=pr=0 end=11
+18:14:51 #89897 run 46263093172.1: 11s  Tphases=pr=0 end=11exit 1 
+    gh: Server Error (HTTP 502)
+    Tphases=pr=0 end=11
+18:14:52 #89903 run 46262973768.1: 11s  Tphases=pr=0 end=11exit 1 
+    gh: Server Error (HTTP 502)
+    Tphases=pr=0 end=11
+18:14:52 #89900 run 46262968149.1: 11s  Tphases=pr=0 end=11exit 1 
+    gh: Server Error (HTTP 502)
+    Tphases=pr=0 end=11
+18:15:00 #89921 run 46263003546.1: 8s  Tphases=pr=0 end=8exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=8
+18:15:00 #89926 run 46263005585.1: 8s  Tphases=pr=0 end=8exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=8
+18:15:01 #89876 run 46262944586.1: 51s  Tphases=pr=0 refs=6 decide=6 lintprep=18 indexed=18 lint=18 premerge=18 merged=50 end=51exit 0 merged by git
+18:15:01 #89886 run 46268346764.1: 37s  Tphases=pr=0 refs=4 decide=4 lintprep=6 indexed=6 lint=6 premerge=6 merged=36 end=37exit 0 merged by git
+18:15:02 #89882 run 46262950597.1: 50s  Tphases=pr=0 refs=3 decide=4 lintprep=13 indexed=13 lint=13 premerge=13 merged=48 end=50exit 0 merged by git
+18:15:02 #89858 run 46262925952.1: 65s group commit: 6 merges fetch=6.467449456s build=1.233515052s push=14.476794392s builder=index slot=32 requests=6 Tphases=pr=0 refs=22 decide=22 lintprep=26 indexed=27 lint=27 premerge=27 merged=63 end=65exit 0 merged by git
+18:15:02 #89867 run 46263066935.1: 59s  Tphases=pr=0 refs=13 decide=13 lintprep=24 indexed=24 lint=24 premerge=24 merged=57 end=59exit 0 merged by git
+18:15:02 #89875 run 46263055712.1: 52s  Tphases=pr=0 refs=8 decide=8 lintprep=20 indexed=20 lint=21 premerge=21 merged=50 end=52exit 0 merged by git
+18:15:18 #89941 run 46263028848.1: 7s  Tphases=pr=0 end=7exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=7
+18:15:19 #89946 run 46263162928.1: 8s  Tphases=pr=0 end=8exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=8
+18:15:20 #89953 run 46263132264.1: 7s  Tphases=pr=0 end=7exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=7
+18:15:23 #89889 run 46263125654.1: 50s  Tphases=pr=0 refs=7 decide=7 lintprep=16 indexed=16 lint=16 premerge=16 merged=49 end=50exit 0 merged by git
+18:15:23 #89913 run 46263159763.1: 40s  Tphases=pr=0 refs=7 decide=7 lintprep=9 indexed=10 lint=10 premerge=10 merged=39 end=40exit 0 merged by git
+18:15:24 #89912 run 46263120326.1: 41s  Tphases=pr=0 refs=2 decide=2 lintprep=5 indexed=6 lint=6 premerge=6 merged=39 end=41exit 0 merged by git
+18:15:24 #89899 run 46262970687.1: 44s  Tphases=pr=0 refs=9 decide=10 lintprep=12 indexed=12 lint=12 premerge=12 merged=42 end=44exit 0 merged by git
+18:15:24 #89884 run 46263127770.1: 62s group commit: 9 merges fetch=4.735418295s build=1.784332414s push=15.654324110s builder=index slot=8 requests=11 Tphases=pr=0 refs=8 decide=8 lintprep=18 indexed=18 lint=18 premerge=18 merged=60 end=62exit 0 merged by git
+18:15:24 #89904 run 46263093690.1: 43s  Tphases=pr=0 refs=6 decide=6 lintprep=8 indexed=8 lint=8 premerge=9 end=43exit 0 already on main
+18:15:24 #89893 run 46263126118.1: 44s  Tphases=pr=0 refs=7 decide=7 lintprep=9 indexed=9 lint=9 premerge=9 end=44exit 0 already on main
+18:15:25 #89927 run 46263005744.1: 33s  Tphases=pr=0 refs=4 decide=4 lintprep=5 indexed=6 lint=6 premerge=6 merged=30 end=33exit 0 merged by git
+18:15:25 #89892 run 46263115321.1: 45s  Tphases=pr=0 refs=8 decide=9 lintprep=11 indexed=11 lint=11 premerge=11 merged=42 end=45exit 0 merged by git
+18:15:25 #89906 run 46262979113.1: 42s  Tphases=pr=0 refs=4 decide=4 lintprep=6 indexed=6 lint=6 premerge=6 merged=39 end=42exit 0 merged by git
+18:15:25 #89894 run 46262964631.1: 45s  Tphases=pr=0 refs=8 decide=8 lintprep=11 indexed=11 lint=11 premerge=11 merged=42 end=45exit 0 merged by git
+18:15:27 #89954 run 46263043807.1: 7s  Tphases=pr=0 end=7exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=7
+18:15:28 #89956 run 46263043795.1: 7s  Tphases=pr=0 end=7exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=7
+18:15:32 #89958 run 46263046210.1: 8s  Tphases=pr=0 end=8exit 1 
+    unexpected end of JSON input
+    Tphases=pr=0 end=8
+18:15:33 #89960 run 46263049414.1: 8s  Tphases=pr=0 end=8exit 1 
+    unexpected end of JSON input
+    Tphases=pr=0 end=8
+18:15:33 #89959 run 46263161823.1: 8s  Tphases=pr=0 end=8exit 1 
+    unexpected end of JSON input
+    Tphases=pr=0 end=8
+18:15:34 #89961 run 46263047633.1: 8s  Tphases=pr=0 end=8exit 1 
+    unexpected end of JSON input
+    Tphases=pr=0 end=8
+18:15:34 #89965 run 46263057790.1: 8s  Tphases=pr=0 end=8exit 1 
+    unexpected end of JSON input
+    Tphases=pr=0 end=8
+18:15:35 #89966 run 46263171964.1: 9s  Tphases=pr=0 end=9exit 1 
+    unexpected end of JSON input
+    Tphases=pr=0 end=9
+18:15:35 #89963 run 46263054427.1: 9s  Tphases=pr=0 end=9exit 1 
+    unexpected end of JSON input
+    Tphases=pr=0 end=9
+18:15:35 #89962 run 46263050995.1: 9s  Tphases=pr=0 end=9exit 1 
+    unexpected end of JSON input
+    Tphases=pr=0 end=9
+18:15:35 #89969 run 46263061195.1: 7s  Tphases=pr=0 end=7exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=7
+18:15:43 #89979 run 46263083827.1: 8s  Tphases=pr=0 end=8exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=8
+18:15:46 #89988 run 46263185382.1: 7s  Tphases=pr=0 end=7exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=7
+18:15:55 #89915 run 46262995463.1: 65s  Tphases=pr=0 refs=9 decide=9 lintprep=11 indexed=12 lint=12 premerge=12 end=65exit 0 already on main
+18:15:55 #89935 run 46263022382.1: 57s  Tphases=pr=0 refs=8 decide=8 lintprep=16 indexed=16 lint=16 premerge=16 merged=56 end=57exit 0 merged by git
+18:15:55 #89919 run 46262997195.1: 64s  Tphases=pr=0 refs=11 decide=11 lintprep=19 indexed=19 lint=19 premerge=19 merged=63 end=64exit 0 merged by git
+18:15:55 #89951 run 46263037282.1: 44s  Tphases=pr=0 refs=4 decide=4 lintprep=7 indexed=7 lint=7 premerge=7 merged=43 end=44exit 0 merged by git
+18:15:55 #89929 run 46263006630.1: 62s  Tphases=pr=0 refs=6 decide=6 lintprep=9 indexed=9 lint=9 premerge=9 end=62exit 0 already on main
+18:15:55 #89914 run 46262991178.1: 70s  Tphases=pr=0 refs=10 decide=10 lintprep=20 indexed=20 lint=20 premerge=20 merged=69 end=70exit 0 merged by git
+18:15:55 #89940 run 46263024745.1: 44s  Tphases=pr=0 refs=5 decide=6 lintprep=8 indexed=8 lint=8 premerge=8 merged=43 end=44exit 0 merged by git
+18:15:56 #89943 run 46263158301.1: 45s  Tphases=pr=0 refs=7 decide=7 lintprep=9 indexed=9 lint=9 premerge=9 merged=43 end=45exit 0 merged by git
+18:15:56 #89937 run 46263023734.1: 45s  Tphases=pr=0 refs=3 decide=3 lintprep=5 indexed=6 lint=6 premerge=6 merged=43 end=45exit 0 merged by git
+18:15:56 #89930 run 46263016072.1: 63s  Tphases=pr=0 refs=7 decide=7 lintprep=9 indexed=9 lint=9 premerge=9 merged=61 end=63exit 0 merged by git
+18:15:57 #89933 run 46263156059.1: 61s group commit: 9 merges fetch=9.031848587s build=1.944339756s push=20.784730832s builder=index slot=23 requests=12 Tphases=pr=0 refs=4 decide=4 lintprep=6 indexed=6 lint=6 premerge=6 merged=59 end=61exit 0 merged by git
+18:16:04 #89939 run 46263023163.1: 53s  Tphases=pr=0 refs=4 decide=4 lintprep=6 indexed=6 lint=6 premerge=6 end=53exit 0 already on main
+18:16:07 #89998 run 46263112163.1: 10s  Tphases=pr=0 end=10exit 1 
+    gh: Server Error (HTTP 502)
+    Tphases=pr=0 end=10
+18:16:08 #90004 run 46263115502.1: 7s  Tphases=pr=0 end=7exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=7
+18:16:08 #89999 run 46263272932.1: 11s  Tphases=pr=0 end=11exit 1 
+18:16:08 #89997 run 46263113140.1: 11s  Tphases=pr=0 end=11exit 1 
+    gh: Server Error (HTTP 502)
+    Tphases=pr=0 end=11
+    gh: Server Error (HTTP 502)
+    Tphases=pr=0 end=11
+18:16:09 #90000 run 46263113208.1: 11s  Tphases=pr=0 end=11exit 1 
+    gh: Server Error (HTTP 502)
+    Tphases=pr=0 end=11
+18:16:09 #90003 run 46263205900.1: 11s  Tphases=pr=0 end=11exit 1 
+    gh: Server Error (HTTP 502)
+    Tphases=pr=0 end=11
+18:16:09 #90001 run 46263111383.1: 11s  Tphases=pr=0 end=11exit 1 
+    gh: Server Error (HTTP 502)
+    Tphases=pr=0 end=11
+18:16:13 #90005 run 46263288334.1: 8s  Tphases=pr=0 end=8exit 1 
+    unexpected end of JSON input
+    Tphases=pr=0 end=8
+18:16:14 #90008 run 46263119302.1: 8s  Tphases=pr=0 end=8exit 1 
+    unexpected end of JSON input
+    Tphases=pr=0 end=8
+18:16:16 #90012 run 46263247233.1: 7s  Tphases=pr=0 end=7exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=7
+18:16:16 #90014 run 46263233287.1: 7s  Tphases=pr=0 end=7exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=7
+18:16:17 #90017 run 46263235378.1: 7s  Tphases=pr=0 end=7exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=7
+18:16:22 #90025 run 46263264591.1: 8s  Tphases=pr=0 end=8exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=8
+18:16:23 #90027 run 46263302817.1: 8s  Tphases=pr=0 end=8exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=8
+18:16:29 #90034 run 46263174386.1: 8s  Tphases=pr=1 end=8exit 1 
+    gh: HTTP 503
+    Tphases=pr=1 end=8
+18:16:32 #89982 run 46263210891.1: 55s  Tphases=pr=0 refs=2 decide=3 lintprep=5 indexed=5 lint=5 premerge=5 merged=54 end=54exit 0 merged by git
+18:16:32 #89977 run 46263198594.1: 58s  Tphases=pr=0 refs=3 decide=3 lintprep=5 indexed=5 lint=5 premerge=5 merged=57 end=58exit 0 merged by git
+18:16:32 #89973 run 46263075015.1: 59s  Tphases=pr=0 refs=5 decide=5 lintprep=7 indexed=7 lint=7 premerge=7 merged=58 end=59exit 0 merged by git
+18:16:32 #89957 run 46263168481.1: 69s  Tphases=pr=0 refs=5 decide=5 lintprep=15 indexed=15 lint=15 premerge=15 merged=68 end=69exit 0 merged by git
+18:16:32 #89987 run 46263085656.1: 54s  Tphases=pr=0 refs=5 decide=5 lintprep=12 indexed=12 lint=13 premerge=13 merged=53 end=54exit 0 merged by git
+18:16:32 #89978 run 46263213331.1: 57s  Tphases=pr=0 refs=3 decide=4 lintprep=6 indexed=6 lint=6 premerge=6 merged=56 end=57exit 0 merged by git
+18:16:32 #89967 run 46263059646.1: 65s  Tphases=pr=0 refs=3 decide=3 lintprep=5 indexed=6 lint=6 premerge=6 merged=64 end=65exit 0 merged by git
+18:16:32 #89944 run 46263140239.1: 81s group commit: 13 merges fetch=13.209342088s build=2.384326841s push=20.605968027s builder=index slot=15 requests=13 Tphases=pr=0 refs=5 decide=5 lintprep=13 indexed=13 lint=13 premerge=13 merged=80 end=81exit 0 merged by git
+18:16:32 #89970 run 46263070589.1: 63s  Tphases=pr=0 refs=2 decide=3 lintprep=5 indexed=5 lint=5 premerge=5 merged=62 end=63exit 0 merged by git
+18:16:32 #89980 run 46263378011.1: 57s  Tphases=pr=0 refs=3 decide=3 lintprep=6 indexed=6 lint=6 premerge=6 merged=56 end=57exit 0 merged by git
+18:16:33 #89981 run 46263081563.1: 57s  Tphases=pr=0 refs=3 decide=3 lintprep=5 indexed=6 lint=6 premerge=6 merged=55 end=57exit 0 merged by git
+18:16:33 #89971 run 46263226438.1: 62s  Tphases=pr=0 refs=9 decide=9 lintprep=18 indexed=18 lint=18 premerge=18 merged=60 end=62exit 0 merged by git
+18:16:33 #89986 run 46263181410.1: 56s  Tphases=pr=0 refs=4 decide=4 lintprep=7 indexed=7 lint=7 premerge=7 merged=54 end=56exit 0 merged by git
+18:16:33 #90038 run 46263304795.1: 7s  Tphases=pr=0 end=7exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=7
+18:16:43 #90050 run 46263189989.1: 9s  Tphases=pr=0 end=8exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=8
+18:16:52 #90061 run 46263222770.1: 8s  Tphases=pr=0 end=8exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=8
+18:16:56 #90065 run 46263400505.1: 7s  Tphases=pr=0 end=7exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=7
+18:17:04 #89991 run 46263096569.1: 75s  Tphases=pr=0 refs=7 decide=7 lintprep=9 indexed=9 lint=9 premerge=9 merged=74 end=75exit 0 merged by git
+18:17:04 #90024 run 46263303334.1: 52s  Tphases=pr=0 refs=3 decide=3 lintprep=6 indexed=6 lint=6 premerge=6 merged=51 end=52exit 0 merged by git
+18:17:04 #90031 run 46263326710.1: 46s  Tphases=pr=0 refs=2 decide=2 lintprep=4 indexed=4 lint=5 premerge=5 merged=45 end=46exit 0 merged by git
+18:17:04 #90032 run 46263319731.1: 46s  Tphases=pr=0 refs=9 decide=9 lintprep=11 indexed=11 lint=11 premerge=11 end=46exit 0 already on main
+18:17:04 #89992 run 46263094923.1: 75s  Tphases=pr=0 refs=6 decide=6 lintprep=14 indexed=14 lint=15 premerge=15 merged=74 end=75exit 0 merged by git
+18:17:05 #90015 run 46263256319.1: 54s  Tphases=pr=0 refs=3 decide=3 lintprep=5 indexed=5 lint=5 premerge=5 merged=53 end=54exit 0 merged by git
+18:17:05 #90028 run 46263163429.1: 48s  Tphases=pr=0 refs=6 decide=6 lintprep=8 indexed=8 lint=9 premerge=9 merged=46 end=48exit 0 merged by git
+18:17:05 #90019 run 46263293025.1: 54s  Tphases=pr=0 refs=12 decide=12 lintprep=14 indexed=15 lint=15 premerge=15 merged=52 end=54exit 0 merged by git
+18:17:05 #90023 run 46263143499.1: 54s  Tphases=pr=0 refs=3 decide=3 lintprep=5 indexed=5 lint=5 premerge=5 merged=52 end=54exit 0 merged by git
+18:17:05 #89994 run 46263237568.1: 71s  Tphases=pr=0 refs=4 decide=4 lintprep=12 indexed=12 lint=12 premerge=12 merged=68 end=70exit 0 merged by git
+18:17:09 #89989 run 46263087489.1: 85s group commit: 10 merges fetch=18.224002985s build=2.278575286s push=11.735021601s builder=index slot=11 requests=11 Tphases=pr=0 refs=7 decide=7 lintprep=9 indexed=9 lint=9 premerge=9 merged=79 end=85exit 0 merged by git
+18:17:15 #90091 run 46263425926.1: 7s  Tphases=pr=0 end=7exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=7
+18:17:17 #90080 run 46263379952.1: 11s  Tphases=pr=0 end=11exit 1 
+    gh: Server Error (HTTP 502)
+    Tphases=pr=0 end=11
+18:17:17 #90078 run 46263368243.1: 11s  Tphases=pr=0 end=11exit 1 
+    gh: Server Error (HTTP 502)
+    Tphases=pr=0 end=11
+18:17:17 #90079 run 46263387059.1: 11s  Tphases=pr=0 end=11exit 1 
+    gh: Server Error (HTTP 502)
+    Tphases=pr=0 end=11
+18:17:17 #90082 run 46263255660.1: 11s  Tphases=pr=0 end=11exit 1 
+    gh: Server Error (HTTP 502)
+    Tphases=pr=0 end=11
+18:17:23 #90095 run 46263272914.1: 8s  Tphases=pr=0 end=8exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=8
+18:17:25 #90096 run 46263276626.1: 8s  Tphases=pr=0 end=8exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=8
+18:17:26 #90099 run 46263280513.1: 8s  Tphases=pr=0 end=7exit 1 
+    gh: The request could not be processed because too many files changed (HTTP 422)
+    Tphases=pr=0 end=7
+18:17:31 #90104 run 46263392169.1: 7s  Tphases=pr=0 end=7exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=7
+18:17:33 #90105 run 46263424224.1: 7s  Tphases=pr=0 end=7exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=7
+18:17:34 #90106 run 46263402970.1: 7s  Tphases=pr=0 end=7exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=7
+18:17:41 #90049 run b90049-4ce1673d0895.3: 68s  Tphases=pr=0 refs=3 decide=3 lintprep=5 indexed=5 lint=6 premerge=6 merged=67 end=68exit 0 merged by git
+18:17:41 #90043 run 46263182601.1: 68s  Tphases=pr=0 refs=3 decide=3 lintprep=6 indexed=7 lint=7 premerge=7 merged=67 end=68exit 0 merged by git
+18:17:41 #90037 run 46263175003.1: 76s group commit: 12 merges fetch=14.535564241s build=3.167886708s push=19.046859021s builder=index slot=2 requests=14 Tphases=pr=0 refs=3 decide=3 lintprep=4 indexed=5 lint=5 premerge=5 merged=75 end=76exit 0 merged by git
+18:17:41 #90053 run 46263291323.1: 67s  Tphases=pr=1 refs=10 decide=11 lintprep=13 indexed=13 lint=14 premerge=14 merged=66 end=67exit 0 merged by git
+18:17:41 #90054 run 46263204656.1: 66s  Tphases=pr=0 refs=5 decide=5 lintprep=8 indexed=8 lint=9 premerge=9 end=66exit 0 already on main
+18:17:41 #90044 run 46263185351.1: 68s  Tphases=pr=0 refs=3 decide=3 lintprep=6 indexed=6 lint=6 premerge=6 end=68exit 0 already on main
+18:17:42 #90026 run 46263246816.1: 87s  Tphases=pr=0 refs=10 decide=10 lintprep=19 indexed=19 lint=19 premerge=19 merged=86 end=87exit 0 merged by git
+18:17:42 #90042 run 46263181854.1: 71s  Tphases=pr=0 refs=4 decide=4 lintprep=15 indexed=17 lint=17 premerge=17 merged=69 end=71exit 0 merged by git
+18:17:42 #90047 run 46263342877.1: 69s  Tphases=pr=0 refs=3 decide=3 lintprep=6 indexed=7 lint=7 premerge=7 merged=67 end=69exit 0 merged by git
+18:17:42 #90110 run 46263404788.1: 7s  Tphases=pr=0 end=7exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=7
+18:17:51 #90052 run 46263327920.1: 76s  Tphases=pr=0 refs=11 decide=11 lintprep=14 indexed=14 lint=14 premerge=14 merged=65 end=76exit 0 merged by git
+18:17:53 #90115 run 46263387702.1: 11s  Tphases=pr=0 end=11exit 1 
+    gh: Server Error (HTTP 502)
+    Tphases=pr=0 end=11
+18:17:54 #90124 run 46263308916.1: 11s  Tphases=pr=0 end=10exit 1 
+    gh: Server Error (HTTP 502)
+    Tphases=pr=0 end=10
+18:17:54 #90125 run 46263309900.1: 10s  Tphases=pr=0 end=10exit 1 
+    gh: Server Error (HTTP 502)
+    Tphases=pr=0 end=10
+18:17:54 #90128 run 46263446738.1: 10s  Tphases=pr=0 end=10exit 1 
+    gh: Server Error (HTTP 502)
+    Tphases=pr=0 end=10
+18:17:54 #90122 run 46274260158.1: 10s  Tphases=pr=0 end=10exit 1 
+    gh: Server Error (HTTP 502)
+    Tphases=pr=0 end=10
+18:18:00 #90133 run 46263450127.1: 7s  Tphases=pr=0 end=7exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=7
+18:18:03 #90138 run 46263338499.1: 7s  Tphases=pr=0 end=7exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=7
+18:18:03 #90137 run 46263467534.1: 7s  Tphases=pr=0 end=7exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=7
+18:18:07 #90070 run 46263358479.1: 61s  Tphases=pr=0 refs=12 decide=12 lintprep=14 indexed=14 lint=15 premerge=15 merged=61 end=61exit 0 merged by git
+18:18:08 #90057 run 46263214634.1: 92s  Tphases=pr=0 refs=7 decide=7 lintprep=18 indexed=18 lint=18 premerge=18 merged=91 end=92exit 0 merged by git
+18:18:08 #90102 run 46263281231.1: 49s  Tphases=pr=0 refs=7 decide=7 lintprep=9 indexed=9 lint=9 premerge=9 merged=48 end=49exit 0 merged by git
+18:18:08 #90072 run 46263344694.1: 62s  Tphases=pr=0 refs=12 decide=12 lintprep=14 indexed=15 lint=15 premerge=15 merged=61 end=62exit 0 merged by git
+18:18:08 #90088 run 46263263727.1: 60s  Tphases=pr=0 refs=2 decide=3 lintprep=4 indexed=5 lint=5 premerge=5 end=60exit 0 already on main
+18:18:08 #90049 run 46263193069.1: 95s group commit: 10 merges fetch=8.152055368s build=1.792439268s push=16.495713559s builder=index slot=19 requests=14 Tphases=pr=0 refs=3 decide=3 lintprep=7 indexed=7 lint=7 premerge=7 end=95exit 0 
+18:18:08 #90097 run 46263422811.1: 50s  Tphases=pr=0 refs=7 decide=7 lintprep=10 indexed=10 lint=10 premerge=10 merged=49 end=50exit 0 merged by git
+18:18:08 #90090 run 46263408936.1: 60s  Tphases=pr=0 refs=2 decide=2 lintprep=4 indexed=4 lint=5 premerge=5 merged=59 end=60exit 0 merged by git
+18:18:08 #90084 run 46263257070.1: 62s  Tphases=pr=0 refs=14 decide=15 lintprep=17 indexed=18 lint=18 premerge=18 merged=61 end=62exit 0 merged by git
+18:18:08 #90107 run 46263436928.1: 40s  Tphases=pr=0 refs=2 decide=3 lintprep=5 indexed=5 lint=5 premerge=5 merged=39 end=40exit 0 merged by git
+18:18:08 #90141 run 46263345392.1: 7s  Tphases=pr=0 end=7exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=7
+18:18:08 #90094 run 46263272747.1: 57s  Tphases=pr=0 refs=8 decide=8 lintprep=10 indexed=10 lint=10 premerge=10 merged=56 end=57exit 0 merged by git
+18:18:09 #90058 run 46263214393.1: 93s  Tphases=pr=0 refs=14 decide=14 lintprep=22 indexed=22 lint=22 premerge=22 merged=91 end=93exit 0 merged by git
+18:18:09 #90069 run 46263238595.1: 71s  Tphases=pr=0 refs=4 decide=4 lintprep=13 indexed=14 lint=14 premerge=14 merged=69 end=71exit 0 merged by git
+18:18:09 #90100 run 46263379142.1: 51s  Tphases=pr=0 refs=7 decide=7 lintprep=9 indexed=10 lint=10 premerge=10 end=51exit 0 already on main
+18:18:10 #90066 run 46263363316.1: 76s  Tphases=pr=0 refs=3 decide=3 lintprep=5 indexed=5 lint=5 premerge=5 merged=73 end=76exit 0 merged by git
+18:18:11 #90041 run 46263181992.1: 103s  Tphases=pr=0 refs=8 decide=8 lintprep=22 indexed=22 lint=22 premerge=22 merged=99 end=103exit 0 merged by git
+18:18:11 #90068 run 46263354982.1: 75s  Tphases=pr=0 refs=8 decide=8 lintprep=18 indexed=18 lint=18 premerge=18 merged=71 end=75exit 0 merged by git
+18:18:17 #90087 run 46263260051.1: 68s  Tphases=pr=0 refs=3 decide=3 lintprep=5 indexed=5 lint=5 premerge=5 end=68exit 1 already on main (comment refused, retried later)
+    git merge (2): already on main
+    unexpected end of JSON input
+    Tphases=pr=0 refs=3 decide=3 lintprep=5 indexed=5 lint=5 premerge=5 end=68
+18:18:17 #90145 run 46263353447.1: 8s  Tphases=pr=0 end=8exit 1 
+    unexpected end of JSON input
+    Tphases=pr=0 end=8
+18:18:18 #90147 run 46263355195.1: 9s  Tphases=pr=0 end=9exit 1 
+    unexpected end of JSON input
+    Tphases=pr=0 end=9
+18:18:18 #90154 run 46263364231.1: 9s  Tphases=pr=0 end=9exit 1 
+    unexpected end of JSON input
+    Tphases=pr=0 end=9
+18:18:18 #90153 run 46263362065.1: 9s  Tphases=pr=0 end=9exit 1 
+    unexpected end of JSON input
+    Tphases=pr=0 end=9
+18:18:18 #90162 run 46263376693.1: 8s  Tphases=pr=0 end=8exit 1 
+    unexpected end of JSON input
+    Tphases=pr=0 end=8
+18:18:19 #90158 run 46263370944.1: 10s  Tphases=pr=0 end=10exit 1 
+    unexpected end of JSON input
+    Tphases=pr=0 end=10
+18:18:19 #90160 run 46263372458.1: 10s  Tphases=pr=0 end=10exit 1 
+18:18:19 #90161 run 46263372900.1: 9s  Tphases=pr=0 end=9exit 1 
+    unexpected end of JSON input
+    Tphases=pr=0 end=10
+    unexpected end of JSON input
+    Tphases=pr=0 end=9
+18:18:19 #90151 run 46263358291.1: 10s  Tphases=pr=0 end=10exit 1 
+18:18:19 #90149 run 46263358524.1: 10s  Tphases=pr=0 end=10exit 1 
+    unexpected end of JSON input
+    Tphases=pr=0 end=10
+    unexpected end of JSON input
+    Tphases=pr=0 end=10
+18:18:19 #90173 run 46263392058.1: 9s  Tphases=pr=1 end=9exit 1 
+    unexpected end of JSON input
+    Tphases=pr=1 end=9
+18:18:19 #90178 run 46263403349.1: 7s  Tphases=pr=0 end=7exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=7
+18:18:20 #90172 run 46263395104.1: 10s  Tphases=pr=1 end=10exit 1 
+    unexpected end of JSON input
+    Tphases=pr=1 end=10
+18:18:21 #90182 run 46263576111.1: 9s  Tphases=pr=0 end=9exit 1 
+    unexpected end of JSON input
+    Tphases=pr=0 end=9
+18:18:21 #90177 run 46263399609.1: 9s  Tphases=pr=0 end=9exit 1 
+    unexpected end of JSON input
+    Tphases=pr=0 end=9
+18:18:21 #90187 run 46263413118.1: 7s  Tphases=pr=0 end=7exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=7
+18:18:21 #90206 run 46263433712.1: 0s  Tphases=pr=0 end=0exit 0 
+18:18:26 #90190 run 46263414683.1: 8s  Tphases=pr=0 end=8exit 1 
+    unexpected end of JSON input
+    Tphases=pr=0 end=8
+18:18:27 #90200 run 46263571408.1: 8s  Tphases=pr=0 end=8exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=8
+18:18:27 #90197 run 46263428682.1: 8s  Tphases=pr=0 end=8exit 1 
+    unexpected end of JSON input
+    Tphases=pr=0 end=8
+18:18:28 #90202 run 46263433899.1: 8s  Tphases=pr=0 end=8exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=8
+18:18:28 #90205 run 46263433547.1: 7s  Tphases=pr=0 end=7exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=7
+18:18:29 #90210 run 46263438075.1: 7s  Tphases=pr=0 end=7exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=7
+18:18:30 #90214 run 46263440615.1: 7s  Tphases=pr=0 end=7exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=7
+18:18:37 #90231 run 46263471901.1: 8s  Tphases=pr=0 end=8exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=8
+18:18:59 #90109 run 46263437769.1: 85s  Tphases=pr=0 refs=4 decide=4 lintprep=11 indexed=12 lint=12 premerge=12 merged=82 end=85exit 0 merged by git
+18:19:07 #90114 run 46263388634.1: 91s  Tphases=pr=0 refs=5 decide=5 lintprep=12 indexed=13 lint=13 premerge=13 merged=91 end=91exit 0 merged by git
+18:19:19 #90129 run 46263317087.1: 94s  Tphases=pr=0 refs=5 decide=5 lintprep=6 indexed=6 lint=6 premerge=6 merged=93 end=94exit 0 merged by git
+18:20:11 #90139 run 46263344491.1: 135s group commit: 20 merges fetch=3.591664181s build=2.506770828s push=13.941240988s builder=index slot=31 requests=25 Tphases=pr=0 refs=10 decide=10 lintprep=17 indexed=17 lint=17 premerge=17 merged=134 end=135exit 0 merged by git
